@@ -7,14 +7,14 @@
     { nixpkgs, ... }:
     let
       pkgs = nixpkgs.legacyPackages.aarch64-darwin;
-      version = "1.4.5";
+      version = "1.5.0";
       twg = pkgs.stdenvNoCC.mkDerivation {
         pname = "twg";
         inherit version;
 
         src = pkgs.fetchurl {
           url = "https://teamwork-graph.atlassian.com/cli/twg-darwin-arm64-v${version}";
-          hash = "sha256-lQE0Q82rDsClMMnKRRb42fqfldtXg9dltlBcTW6QQ88=";
+          hash = "sha256-LwimiyobS/m4JXJ8qxvNQmyzJJrR/NNop9w5fsFvG60=";
         };
 
         dontUnpack = true;
